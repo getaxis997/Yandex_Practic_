@@ -1,0 +1,6 @@
+run,iterations,mean_reward,delta_reward,successes,episodes,mean_error_m,reached,train_seconds
+baseline,1001,147.01,0.0,0,10,0.3961,0,673.5
+max_iters_500,500,142.85,-4.16,0,10,0.3897,0,377.4
+box_target_strong,1001,136.11,-10.9,0,10,0.3886,0,675.3
+qpos_strong,1001,3223.45,3076.44,0,10,0.3886,0,680.9
+box_target_weak,1001,115.0,-32.01,0,10,0.3886,0,674.7

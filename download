@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+menagerie/
+rerun/
+test_runs/
+*.pyc

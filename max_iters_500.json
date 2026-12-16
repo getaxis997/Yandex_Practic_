@@ -1,0 +1,7 @@
+{
+  "num_envs": 2,
+  "seed": 1,
+  "max_iters": 500,
+  "save_interval": 500,
+  "reward_overrides": {}
+}
